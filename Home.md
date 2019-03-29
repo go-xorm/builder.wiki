@@ -1,0 +1,1 @@
+Builder is a lightweight and fast SQL builder for Go language.
